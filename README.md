@@ -91,6 +91,27 @@ SentinelGuard/
 
 ---
 
+## Installation Guide
+
+See the complete step-by-step guide (including troubleshooting & Hindi quick guide) in **[INSTALL.md](INSTALL.md)**.
+
+### Quick Install on Android Phone (Recommended)
+1. Download the latest `SentinelGuard.apk` from the **[Releases](../../releases)** page.
+2. Tap the downloaded APK on your phone. If prompted, enable **Install unknown apps** for your browser or file manager.
+3. Tap **Install** and open **SentinelGuard**. *(If Google Play Protect warns about an unrecognized developer, that is expected for self-compiled open-source debug APKs — tap **More details → Install anyway** only if you trust the source or built it yourself.)*
+4. **Enable 2 Required Audit Permissions:** Open the **Storage** tab inside SentinelGuard and grant:
+   - **All Files Access** (so the Storage & Dropper Scanner can inspect `/Downloads` and external storage)
+   - **Usage Access** (so the app can show when risky apps were last active)
+5. Go to **Dashboard → Run Full Deep Scan**.
+
+### Install via ADB (USB Debugging)
+```bash
+adb devices
+adb install -r SentinelGuard.apk
+```
+
+---
+
 ## Getting Started (Build From Source)
 
 ### Prerequisites
